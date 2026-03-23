@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AB Loop for Audible</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <p class="site-title">AB Loop for Audible</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: March 23, 2026 &nbsp;·&nbsp; Last updated: March 23, 2026</p>
+    </header>
+
+    <main>
+      <a class="back-link" href="../">&#8592; Privacy Center</a>
+
+      <div class="prose">
+
+        <h2>Overview</h2>
+        <p>
+          <strong>AB Loop for Audible</strong> ("the Extension") is an unofficial browser
+          extension that adds section-loop controls to the Audible web player. It is not
+          affiliated with, endorsed by, or sponsored by Audible, Inc. or Amazon.
+          This Privacy Policy explains what data the Extension touches, where it stays,
+          and what it never does.
+        </p>
+
+        <h2>Data We Do Not Collect</h2>
+        <p>The Extension does <strong>not</strong>:</p>
+        <ul>
+          <li>collect, transmit, or share any personally identifiable information;</li>
+          <li>require an account or sign-in of any kind;</li>
+          <li>include analytics, telemetry, or tracking scripts;</li>
+          <li>send any data to external servers;</li>
+          <li>read, copy, or store your Audible account details, library, or listening history.</li>
+        </ul>
+
+        <h2>Local Storage</h2>
+        <p>
+          The Extension saves the following data locally on your device using
+          <code>chrome.storage.local</code>. This data never leaves your browser.
+        </p>
+        <ul>
+          <li><strong>Loop presets</strong> — up to 5 start/end time pairs you choose to save.</li>
+          <li><strong>Minibar window ID</strong> — a temporary Chrome window ID used to track
+              the floating minibar. Cleared automatically when the minibar is closed.</li>
+        </ul>
+        <p>You can remove all stored data at any time by uninstalling the Extension.</p>
+
+        <h2>Permissions</h2>
+        <p>
+          The Extension requests the following Chrome permissions, each used solely for its
+          stated purpose:
+        </p>
+        <ul>
+          <li><strong>scripting</strong> — injects the loop-control script into the Audible
+              tab when the content script is not yet active.</li>
+          <li><strong>storage</strong> — saves loop presets and minibar state locally.</li>
+          <li><strong>tabs</strong> — locates the Audible tab so the popup can communicate
+              with it even when the user is on a different tab.</li>
+          <li><strong>windows</strong> — opens and manages the optional floating minibar window.</li>
+        </ul>
+        <p>
+          Host access is limited to <code>https://www.audible.com/*</code> only.
+          The Extension cannot access any other website.
+        </p>
+
+        <h2>Third-Party Services</h2>
+        <p>
+          This Extension does not integrate with any third-party analytics, advertising,
+          or data-collection services.
+        </p>
+
+        <h2>Children's Privacy</h2>
+        <p>
+          This Extension is not directed at children under the age of 13 and does not
+          knowingly collect personal information from children.
+        </p>
+
+        <h2>Changes to This Policy</h2>
+        <p>
+          If this policy is updated, the revised version will be published at this URL
+          with an updated effective date.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions about this Privacy Policy? Please open an issue on the
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub repository</a>
+          or contact via the developer profile listed on the Chrome Web Store extension page.
+        </p>
+
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        <a href="../">Privacy Center</a>
+        &nbsp;·&nbsp;
+        &copy; <span id="year"></span> — All rights reserved.
+      </p>
+    </footer>
+
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

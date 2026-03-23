@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Center</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <p class="site-title">Privacy Center</p>
+      <h1>Policies & Legal</h1>
+      <p class="subtitle">Privacy policies and legal documents for all projects.</p>
+    </header>
+
+    <main>
+      <div class="card-grid">
+
+        <a class="card" href="audible-loop/">
+          <p class="card-label">Privacy Policy</p>
+          <h2>AB Loop for Audible</h2>
+          <p>Data practices for the AB Loop for Audible browser extension.</p>
+        </a>
+
+        <a class="card" href="project-b/">
+          <p class="card-label">Privacy Policy</p>
+          <h2>Project B</h2>
+          <p>Data practices for Project B.</p>
+        </a>
+
+        <a class="card" href="project-c/">
+          <p class="card-label">Privacy Policy</p>
+          <h2>Project C</h2>
+          <p>Data practices for Project C.</p>
+        </a>
+
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> — All rights reserved.</p>
+    </footer>
+
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
