@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VocaPin Android App</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <p class="site-title">VocaPin — Android</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: April 3, 2026 &nbsp;·&nbsp; Last updated: April 3, 2026</p>
+    </header>
+
+    <main>
+      <a class="back-link" href="../">&#8592; Privacy Center</a>
+
+      <div class="prose">
+
+        <h2>Overview</h2>
+        <p>
+          <strong>VocaPin</strong> ("the App") is an Android application that helps you
+          memorize English vocabulary. You can look up words via text selection in any app,
+          save them to a personal vocabulary list, and review them with TTS pronunciation.
+          This Privacy Policy explains what data the App handles, where it goes, and what
+          it never does.
+        </p>
+
+        <h2>Data Sent to External Services</h2>
+        <p>
+          VocaPin contacts two external services when you use its core features.
+          No data is sent without a direct action from you.
+        </p>
+        <ul>
+          <li>
+            <strong>Google Gemini API</strong> — When you look up a word, the selected text
+            and surrounding context are sent to the Gemini API to retrieve a contextual
+            definition in your chosen language. This request is made only at the moment of
+            lookup and is governed by
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+            Your Gemini API key is required and stored securely on-device (see below).
+          </li>
+          <li>
+            <strong>GitHub Gist API</strong> — If you choose to enable Gist sync, your saved
+            vocabulary list is backed up to a private GitHub Gist under your account.
+            This sync is entirely optional and only occurs when you save or delete a word.
+            Synced data is governed by
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's Privacy Statement</a>.
+            Your GitHub Personal Access Token (PAT) is required and stored securely on-device
+            (see below).
+          </li>
+        </ul>
+
+        <h2>Local Storage &amp; Security</h2>
+        <p>
+          The App stores the following data locally on your device. This data never leaves
+          your device except as described above.
+        </p>
+        <ul>
+          <li><strong>Vocabulary list</strong> — words and their definitions that you have
+              saved, stored in the app's local JSON file.</li>
+          <li><strong>Gemini API Key</strong> — stored in Android Keystore via
+              <code>flutter_secure_storage</code> with encrypted shared preferences.
+              The key is used solely to authenticate Gemini API requests.</li>
+          <li><strong>GitHub Personal Access Token (PAT)</strong> — stored in Android
+              Keystore via <code>flutter_secure_storage</code> with encrypted shared
+              preferences. The token is used solely to sync your vocabulary to your own
+              GitHub Gist.</li>
+          <li><strong>Display preferences</strong> — your chosen native language and
+              per-word gloss selections.</li>
+        </ul>
+        <p>You can remove all stored data at any time by clearing the app's data through
+           Android Settings or by uninstalling the App.</p>
+
+        <h2>Permissions</h2>
+        <p>
+          The App uses the following Android capabilities, each solely for its stated purpose:
+        </p>
+        <ul>
+          <li><strong>Internet access</strong> — to communicate with the Gemini API and
+              GitHub Gist API as described above.</li>
+          <li><strong>Text selection (PROCESS_TEXT)</strong> — allows you to select text in
+              any app and send it to VocaPin for lookup via the system text-selection menu.
+              Only the text you explicitly select is received.</li>
+          <li><strong>Text-to-Speech (TTS)</strong> — uses the device's built-in TTS engine
+              to pronounce saved words. No audio data is transmitted externally.</li>
+        </ul>
+
+        <h2>Data We Do Not Collect</h2>
+        <p>The App does <strong>not</strong>:</p>
+        <ul>
+          <li>collect, transmit, or share any personally identifiable information;</li>
+          <li>require an account or sign-in of any kind;</li>
+          <li>include analytics, telemetry, advertising, or tracking;</li>
+          <li>access your contacts, photos, camera, microphone, or location;</li>
+          <li>read any text beyond what you explicitly select for lookup.</li>
+        </ul>
+
+        <h2>Children's Privacy</h2>
+        <p>
+          This App is not directed at children under the age of 13 and does not knowingly
+          collect personal information from children.
+        </p>
+
+        <h2>Changes to This Policy</h2>
+        <p>
+          If this Privacy Policy is updated, the revised version will be published at this
+          URL with an updated effective date.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions about this Privacy Policy? Please open an issue on the
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub repository</a>
+          or contact via the developer profile listed on the app store page.
+        </p>
+
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        <a href="../">Privacy Center</a>
+        &nbsp;·&nbsp;
+        &copy; <span id="year"></span> — All rights reserved.
+      </p>
+    </footer>
+
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
